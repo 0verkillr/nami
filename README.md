@@ -1,4 +1,4 @@
-# AONAMI: MARÉ NEGRA
+# NAMI: MARÉ NEGRA
 
 Jogo 2D de ação e investigação ambientado em Aonami, cidade costeira fictícia no Japão contemporâneo.
 
