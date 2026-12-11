@@ -16,3 +16,4 @@ Alpha 1.7
 - Durma para recuperar energia e passar o tempo
 
 ## 🌐 Jogar
+https://0verkillr.github.io/nami/
